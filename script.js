@@ -172,19 +172,6 @@ document.querySelectorAll('.skill-category, .project-card, .cert-item, .about-te
 window.addEventListener('scroll', handleScrollAnimations);
 window.addEventListener('load', handleScrollAnimations);
 
-document.getElementById('contact-form').addEventListener('submit', function (e) {
-    e.preventDefault();
-    const btn = this.querySelector('button[type="submit"]');
-    const originalHTML = btn.innerHTML;
-    btn.innerHTML = '<i class="fas fa-check"></i> Envoyé !';
-    btn.style.background = '#28c840';
-    setTimeout(() => {
-        btn.innerHTML = originalHTML;
-        btn.style.background = '';
-        this.reset();
-    }, 2500);
-});
-
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
